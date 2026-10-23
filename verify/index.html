@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify Outreach | Lumen Softworks</title>
+  <meta name="description" content="Check whether a Discord account really represents Lumen Softworks.">
+  <link rel="canonical" href="https://lumensoftworks.com/verify/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lumen Softworks">
+  <meta property="og:title" content="Verify Outreach | Lumen Softworks">
+  <meta property="og:description" content="Check whether a Discord account really represents Lumen Softworks.">
+  <meta property="og:url" content="https://lumensoftworks.com/verify/">
+  <meta property="og:image" content="https://lumensoftworks.com/assets/img/logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#08090b">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="verify" data-root="../">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero" style="padding-bottom:clamp(72px, 10vw, 140px)">
+      <!-- Text on the left, the check on the right (stacked on small screens) -->
+      <div class="container verify-layout">
+        <div class="reveal">
+          <span class="eyebrow">Verify outreach</span>
+          <h1 class="wide">Is that really <span class="gold-text">Lumen?</span></h1>
+          <p>If someone messages you saying they work with Lumen Softworks, check their Discord user ID here before you share anything or keep talking.</p>
+          <p class="notice">A matching name or profile picture isn't proof. Only the user ID is.</p>
+        </div>
+        <form class="verify-card reveal" id="verify-form">
+          <h2 class="wide">Check a Discord user</h2>
+          <p class="muted">Paste the numeric user ID of the account that contacted you.</p>
+          <div class="verify-row field">
+            <label for="discord-id" class="sr-only" style="position:absolute;left:-9999px">Discord user ID</label>
+            <input id="discord-id" inputmode="numeric" placeholder="Discord user ID" autocomplete="off">
+            <button class="btn btn--gold" type="submit">Check user</button>
+          </div>
+          <div class="verify-result" id="verify-result" role="status"></div>
+          <p class="verify-hint">How to find it: in Discord, turn on Developer Mode (Settings, then Advanced), then right-click the account and choose "Copy User ID".</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/fx.js"></script>
+</body>
+</html>

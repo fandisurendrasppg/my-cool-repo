@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumen Softworks | Create, Partner, Shine</title>
+  <meta name="description" content="Lumen Softworks is a Roblox game studio that creates, launches and grows original experiences.">
+  <link rel="canonical" href="https://lumensoftworks.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lumen Softworks">
+  <meta property="og:title" content="Lumen Softworks | Create, Partner, Shine">
+  <meta property="og:description" content="Lumen Softworks is a Roblox game studio that creates, launches and grows original experiences.">
+  <meta property="og:url" content="https://lumensoftworks.com/">
+  <meta property="og:image" content="https://lumensoftworks.com/assets/img/logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#08090b">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body data-page="home" data-root="">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__media">
+        <!-- To use a video background: drop it in assets/video/ and uncomment.
+        <video autoplay muted loop playsinline poster="assets/img/hero.jpg"><source src="assets/video/hero.mp4" type="video/mp4"></video> -->
+        <div class="hero__rays"></div>
+        <!-- 3D avatar (assets/js/avatar3d.js). The logo below is the fallback when 3D can't run. -->
+        <div class="hero__3d" data-3d="hero" data-plate="off"></div>
+        <img class="hero__mark" src="assets/img/logo.png" alt="">
+      </div>
+      <div class="hero__shade"></div>
+      <a class="hero__scroll" href="#games-track" aria-label="Scroll down"></a>
+      <div class="container">
+        <div class="hero__copy reveal">
+          <h1 class="hero__heading wide">Built to glow.<br><span class="gold-text">Made to last.</span></h1>
+          <p class="hero__description">We create, launch and grow original Roblox experiences that bring players together and keep them coming back.</p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="about/">About Us</a>
+            <a class="btn btn--ghost" href="careers/">Careers</a>
+          </div>
+          <div class="emotes" role="group" aria-label="Make the avatar move" hidden>
+            <span class="eyebrow">Try it</span>
+            <button class="btn btn--ghost btn--sm" type="button" data-emote="wave">Wave</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-emote="dance">Dance</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-emote="jump">Jump</button>
+            <button class="btn btn--ghost btn--sm" type="button" data-emote="spin">Spin</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED GAMES -->
+    <section class="games">
+      <div class="container">
+        <div class="games__head reveal">
+          <div>
+            <h2 class="wide">Our brightest experiences</h2>
+            <p>Games we've made, helped build and partnered on</p>
+          </div>
+          <div class="arrows">
+            <button class="arrow" data-scroll="-1" data-target="games-track" aria-label="Scroll left"><span class="chev chev--l"></span></button>
+            <button class="arrow" data-scroll="1" data-target="games-track" aria-label="Scroll right"><span class="chev"></span></button>
+          </div>
+        </div>
+        <div class="games__track" id="games-track"></div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="quick-stats">
+      <div class="container">
+        <div class="stats__grid" id="stats-grid"></div>
+      </div>
+      <div class="statement container">
+        <p>Lumen Softworks partners with creators to build and scale great games. We turn new ideas into <span class="gold-text">bright experiences</span> and help existing ones reach more players.</p>
+      </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section class="partners" aria-label="Partners">
+      <p class="eyebrow">Brands &amp; partners</p>
+      <div class="marquee" id="partners-marquee"></div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="overview section">
+      <div class="container">
+        <span class="eyebrow reveal">About us</span>
+        <div class="overview__grid">
+          <div class="panel panel--glow reveal">
+            <h2 class="wide heading-huge" style="font-size:clamp(32px,4vw,56px);margin-bottom:22px;position:relative">Roblox-native.<br><span class="gold-text">Growth-driven.</span></h2>
+            <p>We pair deep Roblox know-how with data-led growth to help games scale and stay healthy. Whether it's a new partnership, ongoing LiveOps, full development or long-term support, our team finds the opportunities that turn good experiences into lasting ones.</p>
+            <a class="btn btn--gold" href="about/">Learn More</a>
+          </div>
+          <div class="metrics">
+            <div class="metric reveal">
+              <span class="eyebrow">Total asset value</span>
+              <div class="metric__value wide gold-text">$<span data-count="3.26" data-dec="2" data-suffix="">0</span><small>M</small></div>
+            </div>
+            <div class="metric reveal">
+              <span class="eyebrow">Award winner</span>
+              <div class="metric__value wide gold-text"><span data-count="2" data-dec="0" data-suffix="">0</span><small>x</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="stack" id="stack" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process section">
+      <div class="container">
+        <div class="process__head reveal">
+          <div>
+            <span class="eyebrow">How we work</span>
+            <h2 class="wide" style="margin-top:14px">Our process, <span class="gold-text">step by step</span></h2>
+          </div>
+          <a class="btn btn--ghost" href="about/">Learn More</a>
+        </div>
+        <div class="process__track" id="process-track"></div>
+        <div class="process__controls">
+          <button class="arrow" data-proc="-1" aria-label="Previous step"><span class="chev chev--l"></span></button>
+          <span class="process__pos">01 / 04</span>
+          <button class="arrow" data-proc="1" aria-label="Next step"><span class="chev"></span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-contact"></div>
+  <div id="site-footer"></div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script type="module" src="assets/js/avatar3d.js"></script>
+</body>
+</html>
