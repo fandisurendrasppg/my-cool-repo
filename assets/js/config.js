@@ -77,7 +77,11 @@ window.LUMEN = {
   // Anyone without their own banner gets teamBanner, the Lumen Softworks banner.
   teamBanner: "assets/img/team-banner.webp",
   team: [
-    { id: "357626903982505994", name: "Lumen Staff", role: "Staff" }  // name/role show only if the live Discord profile can't load
+    { id: "357626903982505994", name: "Lumen Staff", role: "Staff" },
+    { id: "280343071239962624", name: "Lumen Staff", role: "Staff" },
+    { id: "236813330851823616", name: "Lumen Staff", role: "Staff" },
+    { id: "652778675967623169", name: "Lumen Staff", role: "Staff" },
+    { id: "326905851464122371", name: "Lumen Staff", role: "Staff" },
   ],
 
   // Merch page. Set images to files in assets/img/merch/
